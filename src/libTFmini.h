@@ -1,6 +1,7 @@
 #include <stdint.h>
+#include <stdio.h>
 
 /*
 *  
 */
-uint8_t name(uint16_t distance, uint16_t strength, uint8_t *buff, uint8_t buff_size);
+uint8_t build_tfmini_data(uint16_t distance, uint16_t strength, uint8_t *buff, uint8_t buff_size);
