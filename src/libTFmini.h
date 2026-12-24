@@ -1,6 +1,8 @@
 #include <stdint.h>
 #include <stdio.h>
 
+#define TFMINI_FRAME_SIZE 9
+
 /*
 *  
 */
