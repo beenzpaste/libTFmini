@@ -16,7 +16,9 @@ uint8_t build_tfmini_data(uint16_t distance, uint16_t strength, uint8_t *buff, u
     buff[3] = (uint8_t)(distance >> 8);     // distance high 8 bits 
     buff[4] = (uint8_t)(strength & 0xFF);   // strength low 8 bits
     buff[5] = (uint8_t)(strength >> 8);     // strength high 8 bits
-    buff[7] = 
+
+    buff[6] = 0x00;                         // integration time
+    buff[7] = 0x00                          // reserved byte
     
     // checksum parity bit
     for (uint8_t i=0; i<8; i++){
